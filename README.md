@@ -10,11 +10,11 @@ I build AI agents and automations that solve real business problems, bridging th
 ** Automation & no-code: ** n8n • Botpress • Lovable • Base44
 ** Integrations: ** Twilio (Whatsapp) • Google Calendar & Sheets APIs 
 
-### Projects 
+### 🚀 Projects
 | Project | What it does | Tech |
 |---|---|---|
-| [budget-manager](https://github.com/lucreziacaleo6-droid/budget-manager) | _One sentence: what it does_ | Python |
-| [smd-app](https://github.com/lucreziacaleo6-droid/smd-app) | _One sentence: what it does_ | _Tech used_ |
+| [smd-app](https://github.com/lucreziacaleo6-droid/smd-app) | Personal finance ledger with a command line and a web API: account balances, spending by category and monthly reports, stored in a database. Tested automatically on every pull request. | Python · FastAPI · SQLAlchemy · SQLite · pytest · GitHub Actions |
+| [budget-manager](https://github.com/lucreziacaleo6-droid/budget-manager) | Command-line budget app that adds, lists and summarizes transactions in several currencies, with strict input validation and safe CSV saving. | Python · pytest |
 | AI Booking Agent *(coming soon)* | WhatsApp assistant that books appointments into Google Calendar automatically | Claude API · Twilio · Google APIs |
 
 ### Currently
