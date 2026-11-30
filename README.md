@@ -4,13 +4,13 @@
 
 I build AI agents and automations that solve real business problems, bridging the technical side and the business side. My background is in digital economics, finance and digital transformation, and I'm now studying Computer Science at IE University in Madrid.
 
-### What I work with 
-** Languages: ** Python • SQL
-** AI: ** Anthropic Claude API • LLM Agents • Prompt engineering
-** Automation & no-code: ** n8n • Botpress • Lovable • Base44
-** Integrations: ** Twilio (Whatsapp) • Google Calendar & Sheets APIs 
+### What I work with 
+**Languages:** Python • SQL
+**AI:** Anthropic Claude API • LLM Agents • Prompt engineering
+**Automation & no-code:** n8n • Botpress • Lovable • Base44
+**Integrations:** Twilio (Whatsapp) • Google Calendar & Sheets APIs 
 
-### 🚀 Projects
+### Projects
 | Project | What it does | Tech |
 |---|---|---|
 | [smd-app](https://github.com/lucreziacaleo6-droid/smd-app) | Personal finance ledger with a command line and a web API: account balances, spending by category and monthly reports, stored in a database. Tested automatically on every pull request. | Python · FastAPI · SQLAlchemy · SQLite · pytest · GitHub Actions |
@@ -23,7 +23,7 @@ I build AI agents and automations that solve real business problems, bridging th
 - Open to **internship opportunities in AI / Automation / Product**
 
 
-### 📫 Contact
+### Contact
 [LinkedIn](https://www.linkedin.com/in/lucrezia-caleo-32b191206/) · lucreziacaleo6@gmail.com
 
 🇮🇹 Italian (native) · 🇬🇧 English (C2) · 🇪🇸 Spanish (learning)
