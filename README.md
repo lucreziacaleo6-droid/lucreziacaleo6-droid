@@ -4,11 +4,14 @@
 
 I build AI agents and automations that solve real business problems, bridging the technical side and the business side. My background is in digital economics, finance and digital transformation, and I'm now studying Computer Science at IE University in Madrid.
 
-### What I work with 
-**Languages:** Python • SQL
-**AI:** Anthropic Claude API • LLM Agents • Prompt engineering
-**Automation & no-code:** n8n • Botpress • Lovable • Base44
-**Integrations:** Twilio (Whatsapp) • Google Calendar & Sheets APIs 
+<h3>🔧 What I work with</h3>
+<ul>
+  <li><b>Languages:</b> Python · SQL</li>
+  <li><b>AI:</b> Anthropic Claude API · LLM agents · Prompt engineering</li>
+  <li><b>Automation & no-code:</b> n8n · Botpress · Lovable · Base44</li>
+  <li><b>Backend & tools:</b> FastAPI · SQLAlchemy · pytest · Git & GitHub Actions</li>
+  <li><b>Integrations:</b> Twilio (WhatsApp) · Google Calendar & Sheets APIs</li>
+</ul>
 
 ### Projects
 | Project | What it does | Tech |
