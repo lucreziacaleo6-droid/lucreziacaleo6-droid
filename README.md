@@ -4,7 +4,7 @@
 
 I build AI agents and automations that solve real business problems, bridging the technical side and the business side. My background is in digital economics, finance and digital transformation, and I'm now studying Computer Science at IE University in Madrid.
 
-<h1>What I work with</h1>
+<h3>What I work with</h3>
 <ul>
   <li><b>Languages:</b> Python · SQL</li>
   <li><b>AI:</b> Anthropic Claude API · LLM agents · Prompt engineering</li>
