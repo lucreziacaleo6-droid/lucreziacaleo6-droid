@@ -5,7 +5,7 @@
 <!--
 **lucreziacaleo6-droid/lucreziacaleo6-droid** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
-I build AI agents and automations that solve real business problems, bridging the technical side and the business side. My background is in digital economics, finance and digital transformation, and I'm now studying Computer Science at IE University in Madrid.
+<I build AI agents and automations that solve real business problems, bridging the technical side and the business side. My background is in digital economics, finance and digital transformation, and I'm now studying Computer Science at IE University in Madrid.>
 
 - 🔭 I’m currently working on ...
 - 🌱 I’m currently learning ...
