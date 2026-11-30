@@ -24,6 +24,6 @@ I build AI agents and automations that solve real business problems, bridging th
 
 
 ### 📫 Contact
-[LinkedIn](https://www.linkedin.com/in/YOUR-LINK) · your.email@example.com
+[LinkedIn](https://www.linkedin.com/in/lucrezia-caleo-32b191206/) · lucreziacaleo6@gmail.com
 
 🇮🇹 Italian (native) · 🇬🇧 English (C2) · 🇪🇸 Spanish (learning)
